@@ -33,7 +33,7 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 20px;
-  background: rgba(15, 23, 42, 0.9);
+  background: #66023c;
   padding: 30px;
   border-radius: 30px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
@@ -73,12 +73,12 @@ body {
 .stat-value {
   font-size: 2rem;
   font-weight: bold;
-  color: #818cf8;
+  color: #d987cd;
 }
 
 .reset-btn {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
+  background: #cc63a7;
+  color: rgb(10, 8, 8);
   border: none;
   padding: 12px 30px;
   font-size: 1.1rem;
@@ -99,7 +99,7 @@ body {
 }
 
 .win-message {
-  background: rgba(15, 23, 42, 0.95);
+  background: #66023c;
   padding: 30px 50px;
   border-radius: 15px;
   text-align: center;
@@ -160,7 +160,7 @@ body {
 }
 
 .card-front {
-  background: linear-gradient(to bottom, #0f172a, #0b0f1a);
+  background: #66023c;
   color: white;
   font-weight: bold;
   font-size: 3rem;
@@ -169,7 +169,7 @@ body {
 }
 
 .card-back {
-  background: #1e1e1e;
+  background: #cc63a7;
   font-size: 4rem;
   z-index: 0;
   border: 2px solid rgba(255, 255, 255, 0.1);
@@ -192,7 +192,7 @@ body {
 .card.matched .card-back {
   background: rgba(126, 211, 33, 0.2);
   box-shadow: 0 0 20px rgba(126, 211, 33, 0.4);
-  border: 2px solid rgba(126, 211, 33, 0.5);
+  border: 2px solid rgba(53, 100, 3, 0.5);
 }
 
 .card:hover:not(.matched):not(.flipped) .card-front {
